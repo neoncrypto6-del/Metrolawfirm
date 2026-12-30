@@ -86,9 +86,9 @@ export function Footer() {
               <li className="flex items-start gap-3">
                 <MapPinIcon className="w-5 h-5 text-metro-gold flex-shrink-0 mt-0.5" />
                 <span className="text-metro-muted text-sm">
-                  100 Prestige Tower, Suite 4500
+                  Broadway Towers 955 11th Avenue
                   <br />
-                  New York, NY 10005
+                   San Diego, CA 92101
                 </span>
               </li>
               <li className="flex items-center gap-3">
